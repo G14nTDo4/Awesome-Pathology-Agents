@@ -1,6 +1,7 @@
 # Awesome-Pathology-Agents
 
 Awesome papers and datasets specifically focused on computational pathology. <img src="CPath_Agents.png" width="500px" align="right" />
+★ 2026.12.15 - A standardized WSI agent library: [SWAN](https://github.com/G14nTDo4/SWAN)
 
 - [Awesome-Pathology-Agents](#awesome-pathology-agents)
   - [Survey](#survey)
